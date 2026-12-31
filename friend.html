@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rishabh, the fun side</title>
+<meta name="robots" content="noindex">
+<link rel="preload" as="image" href="start_s.webp" media="(pointer:coarse)">
+<link rel="stylesheet" href="font.css">
+<style>
+:root{color-scheme:dark;--ink:#fff;--soft:#d3ccc5}
+*{box-sizing:border-box;min-width:0}
+html{background:#000}
+body{margin:0;background:#000;color:var(--ink);font:480 16px/1.4 Anybody,system-ui,sans-serif;overflow-x:clip}
+#sky{position:fixed;inset:0;width:100%;height:100%;height:100lvh;display:block}
+#track{height:3000vh;height:3000svh}
+.w{position:fixed;z-index:2;opacity:0;visibility:hidden;will-change:opacity,transform}
+h1,h2,p{margin:0;font-weight:inherit}
+.loud{font-weight:850;line-height:1.02;letter-spacing:-.005em;text-wrap:balance}
+.loud span{display:inline-block;will-change:transform,opacity}
+.small{color:var(--soft);text-wrap:balance}
+/* phone: the picture above, words below */
+.w{left:6.6vw;right:6.6vw;top:auto;bottom:7svh}
+#w0{top:63.5svh;bottom:auto}
+#w0 h1{font-weight:800;font-size:min(8.95vw,5svh);line-height:1.05;margin-bottom:1.3svh}
+#w0 p{font-size:min(4.1vw,2.1svh);line-height:1.34;margin-top:1.45svh;color:var(--soft)}
+#w0 p.b{color:#fff;font-weight:600;margin-top:0}
+.loud{font-size:min(12.6vw,7.4svh)}
+.small{font-size:min(4.7vw,2.5svh);margin-top:1.3svh}
+#w11{top:62svh;bottom:auto}#w11 .loud{font-size:min(11.6vw,6.8svh)}
+button{font:600 16px/1 Anybody,system-ui,sans-serif;color:#fff;background:none;border:1.5px solid #ffffff66;border-radius:999px;padding:15px 22px;min-height:46px;margin-top:3svh;cursor:pointer}
+button:hover{border-color:#fff}button:focus-visible{outline:3px solid #7fd8ff;outline-offset:3px}
+#hint{left:0;right:0;top:auto;bottom:2.2svh;text-align:center;font-size:13.5px;color:#a9a29b}
+#load{position:fixed;left:50%;top:50%;width:120px;height:2px;margin-left:-60px;background:#ffffff22;z-index:3;transition:opacity .5s}
+#load i{display:block;height:100%;width:0;background:#fff}
+#load.more{opacity:.9!important;top:auto;bottom:3svh}#load b{display:none}#load.more b{display:block;position:absolute;left:-60px;right:-60px;bottom:9px;text-align:center;font-weight:480;font-size:13.5px;line-height:1.3;color:#a9a29b}
+@media (min-aspect-ratio:19/20){
+ #track{height:2800vh}
+ #w0{left:63.2vw;right:3vw;top:50%;transform:translateY(-50%)}
+ #w0 h1{font-size:min(4.4vw,8.2vh);line-height:1.06;margin-bottom:3.6vh}#w0 h1 br{display:inline}
+ #w0 p{font-size:max(12.5px,min(1.58vw,2.9vh));line-height:1.4;margin-top:2.7vh}
+ .w{left:6.5vw;right:auto;width:34vw;top:auto;bottom:13vh}
+ .loud{font-size:min(4.9vw,9.2vh)}
+ .small{font-size:max(13.5px,min(1.75vw,3.1vh));margin-top:2vh}
+ #w1 .loud{font-size:min(6.1vw,11.4vh)}#w1{width:36vw;bottom:13vh}
+ #w0{width:auto;bottom:auto}#hint{width:auto;left:0;right:0;bottom:2.2vh}
+ #w11{left:63.2vw;right:3vw;width:auto;top:34vh;bottom:auto}#w11 .loud{font-size:min(4.6vw,8.6vh)}
+}
+@media (max-aspect-ratio:19/20){#w0 h1 br{display:none}}
+/* no 3D: the same story as a plain page */
+.plain #sky,.plain #track,.plain #load,.plain #hint,.plain button{display:none}
+.plain .w,.plain #w1,.plain #w0,.plain #w11{position:static;width:auto;opacity:1;visibility:visible;transform:none!important;padding:0 7vw 9vh;max-width:760px;margin:auto}
+.plain .w *{opacity:1!important;transform:none!important}
+#why{display:none}#why.on{display:block;position:fixed;z-index:9;left:0;right:0;bottom:0;margin:0;padding:12px 16px 26px;background:#000d;font-size:12px;line-height:1.45;color:#cfc8c0;overflow-wrap:anywhere;pointer-events:none}.plain #why{display:block;max-width:760px;margin:auto;padding:0 7vw 5vh;font-size:13px;color:#8d8780;overflow-wrap:anywhere}
+#still{display:none}.plain #still{display:block;width:min(100%,620px);margin:0 auto 4vh}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<img id="still" alt="A man with swept-back dark hair and a beard, with coloured dust around him">
+<main>
+ <section class="w" id="w0">
+  <h1>Hey, <br>I’m Rishabh.</h1>
+  <p class="b">You picked the fun side.</p>
+ </section>
+ <section class="w" id="w1"><h2 class="loud">I get curious. Then it gets out of hand.</h2></section>
+ <section class="w" id="w2"><h2 class="loud">Up here, it all goes quiet.</h2></section>
+ <section class="w" id="w3"><h2 class="loud">I stay for the stories.</h2></section>
+ <section class="w" id="w4"><h2 class="loud">Why buy it when I can build it?</h2></section>
+ <section class="w" id="w5"><h2 class="loud">Some things I build, you can’t touch.</h2></section>
+ <section class="w" id="w6"><h2 class="loud">Some days I lift.</h2></section>
+ <section class="w" id="w7"><h2 class="loud">Some days I dance.</h2></section>
+ <section class="w" id="w8"><h2 class="loud">And some days, nothing at all.</h2></section>
+ <section class="w" id="w9"><h2 class="loud">Scared? Yes. | Going to jump? | Also YES.</h2></section>
+ <section class="w" id="w10"><h2 class="loud">24 hours was never enough.</h2></section>
+ <section class="w" id="w11"><h2 class="loud">So, what are we doing next?</h2><button type="button" id="again">Go again</button></section>
+</main>
+<p class="w" id="hint">Scroll for a story</p>
+<div id="load"><b>The story is loading</b><i></i></div>
+<p id="why"></p>
+<div id="track"></div>
+<script src="friend.js"></script>
+</body>
+</html>
