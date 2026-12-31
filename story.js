@@ -111,7 +111,7 @@ let opening=false; function boot(){ if(booted||gone) return; booted=true; try{ Z
 // order of work: shapes first, while only the question is on screen; then the fingerprint opens; then the chip's part, a little at a time.
 // Nothing may be left for the moment he scrolls: that is what made the first half jerk
 const nap=ms=>new Promise(r=>setTimeout(r,ms)); let turn_=0;
-async function ready(){ const me=++turn_, off=()=>gone||me!==turn_||!Z||window.__stop; window.CVBUSY=true; await nap(20); if(!gone&&me===turn_) boot(); try{ while(!off()&&!opening&&Z.ahead()) await nap(0); }catch(e){ console.warn(e); } window.CVBUSY=false; if(gone||me!==turn_) return; window.FRONT.start(); await nap(2500); try{ while(!off()&&!opening&&!on&&!hurry&&Z.idle()) await nap(70); }catch(e){ console.warn(e); } }
+async function ready(){ const me=++turn_, off=()=>gone||me!==turn_||!Z||window.__stop; window.CVBUSY=true; await nap(20); if(!gone&&me===turn_) boot(); try{ while(!off()&&!opening&&Z.ahead()) await nap(0); }catch(e){ console.warn(e); } window.CVBUSY=false; if(gone||me!==turn_) return; window.FRONT.start(); await nap(2500); await Promise.race([window.FILMSOON,nap(3000)]); try{ while(!off()&&!opening&&!on&&!hurry&&Z.idle()) await nap(70); }catch(e){ console.warn(e); } }
 // he has picked: finish what is left while the lines are still running level
 let hurry=false; window.CVREADY=async most=>{ hurry=true; const t0=performance.now(); try{ while(performance.now()-t0<most&&(!Z||Z.jobs.length)){ if(Z){ if(!Z.ahead()) Z.idle(); } else if(!window.CVBUSY&&booted&&!ext) break; await new Promise(r=>requestAnimationFrame(r)); } }catch(e){ console.warn(e); } hurry=false; };
 
